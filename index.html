@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<!-- 判定：製作者＝MUSE；網頁＝A 個人品牌（主角洪嘉鴻本人，沒有報名場次） -->
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>洪嘉鴻｜珠算九段、心算十段，高強珠心算數學創辦人</title>
+<meta name="description" content="洪嘉鴻，台南高強珠心算數學補習班創辦人兼主任，珠算九段、心算十段、商業計算技術士乙級，台南市補習教育事業協會第十三屆理事長。小班制個別指導、家教式個性化教學，東區、南區兩分班，免費一堂課試聽。">
+<style>
+:root{
+  --navy:#0d2149; --navy2:#16305f; --blue:#1d4e89; --gold:#d9a441; --gold2:#f3d489;
+  --paper:#fffdf6; --sand:#faf1dc; --foam:#eef2f8; --ink:#1c2733; --muted:#55636f; --line:#dde3ec;
+  --red:#c0392b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  font-size:22px;line-height:1.75;color:var(--ink);background:var(--paper);
+  word-break:keep-all;line-break:strict;overflow-wrap:break-word;
+}
+img{max-width:100%;display:block}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.nw{white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+section{padding:84px 0}
+.kicker{font-size:20px;letter-spacing:.35em;color:var(--red);font-weight:700;margin-bottom:10px}
+h2{font-size:44px;line-height:1.35;color:var(--navy);margin-bottom:18px}
+.lead{color:var(--muted);max-width:920px;margin-bottom:36px}
+.rise{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rise.in{opacity:1;transform:none}
+
+/* 段落導覽小圓點 */
+.dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:14px}
+.dots a{width:14px;height:14px;border-radius:50%;background:#c3cede;border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+.dots a.on{background:var(--gold)}
+.dots a:hover{text-decoration:none}
+
+/* 開場 */
+.hero{position:relative;background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 55%,var(--blue) 100%);color:#fff;overflow:hidden;padding:96px 0 110px}
+#beads{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .wrap>*{min-width:0}
+.hero .kicker{color:var(--gold2)}
+.hero h1{font-size:76px;line-height:1.2;letter-spacing:.04em}
+.hero .en{font-size:24px;letter-spacing:.42em;color:#b9cbe4;margin:8px 0 22px}
+.hero .tag{font-size:30px;line-height:1.6;font-weight:700;color:#fff;margin-bottom:18px}
+.hero .sub{color:#dbe6f4;max-width:580px}
+.badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.badges span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:999px;padding:7px 20px;font-size:20px;font-weight:700}
+.hero figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);background:#fff;max-width:520px;justify-self:center;width:100%}
+.hero figure img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:top}
+.hero figcaption{background:#fff;color:var(--ink);font-size:20px;padding:14px 22px}
+
+/* 跑馬燈 */
+.marquee{background:var(--gold);color:#3d2c07;overflow:hidden;padding:13px 0;font-weight:700;font-size:21px}
+.marquee .track{display:inline-block;white-space:nowrap;animation:scroll 30s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* 重點數字 */
+.numbers{background:var(--foam);padding:64px 0}
+.num-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.num-grid>*{min-width:0}
+.num{background:#fff;border-radius:18px;padding:30px 24px;text-align:center;box-shadow:0 8px 24px rgba(13,33,73,.08);transition:transform .3s ease}
+.num:hover{transform:translateY(-6px)}
+.num .v{font-size:52px;font-weight:800;color:var(--navy);line-height:1.2}
+.num .v small{font-size:26px;color:var(--red)}
+.num .l{color:var(--muted);font-size:20px;margin-top:6px}
+
+/* 學經歷 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+.split>*{min-width:0}
+.split figure{border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(13,33,73,.16)}
+.split figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.split figcaption{background:var(--sand);color:var(--ink);font-size:20px;padding:13px 20px}
+.resume{list-style:none}
+.resume li{background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:14px;padding:20px 24px;margin-bottom:16px}
+.resume .r{font-weight:800;color:var(--navy);font-size:24px}
+.resume .d{color:var(--muted)}
+
+/* 專長 */
+.expert{background:var(--sand)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:start}
+.cards>*{min-width:0}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 12px 32px rgba(13,33,73,.10);transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(13,33,73,.18)}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card .body{padding:26px 28px 30px;color:var(--ink)}
+.card h3{font-size:28px;color:var(--navy);margin-bottom:12px}
+.card p{color:#3c4a57}
+.card ul{list-style:none;margin-top:12px}
+.card li{color:#3c4a57;padding-left:26px;position:relative;margin-bottom:6px}
+.card li::before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:800}
+
+/* 生活事蹟 */
+.story-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:start}
+.story-grid>*{min-width:0}
+.timeline{position:relative;margin-top:8px}
+.timeline::before{content:"";position:absolute;left:118px;top:6px;bottom:6px;width:4px;background:linear-gradient(var(--gold),var(--blue));border-radius:4px}
+.tl{display:grid;grid-template-columns:96px 44px 1fr;gap:0 8px;margin-bottom:26px;align-items:start}
+.tl>*{min-width:0}
+.tl .yr{font-size:26px;font-weight:800;color:var(--red);text-align:right;padding-top:16px}
+.tl .dot{width:22px;height:22px;border-radius:50%;background:#fff;border:6px solid var(--gold);margin:22px auto 0;position:relative;z-index:1}
+.tl .box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 26px;box-shadow:0 8px 22px rgba(13,33,73,.06)}
+.tl h3{font-size:25px;color:var(--navy);margin-bottom:6px}
+.tl p{color:#3c4a57}
+.story-side figure{border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(13,33,73,.16);margin-bottom:26px}
+.story-side figure img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.story-side figcaption{background:var(--sand);color:var(--ink);font-size:20px;padding:13px 20px}
+.quote{background:var(--foam);border-left:6px solid var(--gold);border-radius:16px;padding:28px;color:var(--ink)}
+.quote p{margin-bottom:12px}
+.quote .who{color:var(--muted);font-size:20px;font-weight:700}
+
+/* 公益足跡 */
+.good{background:var(--navy);color:#fff}
+.good h2{color:#fff}
+.good .lead{color:#c9d6ea}
+.good-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+.good-grid>*{min-width:0}
+.gcard{background:#fff;color:var(--ink);border-radius:18px;padding:28px;transition:transform .3s ease}
+.gcard:hover{transform:translateY(-6px)}
+.gcard .ic{font-size:34px;line-height:1;margin-bottom:14px}
+.gcard h3{font-size:25px;color:var(--navy);margin-bottom:10px}
+.gcard p{color:#3c4a57}
+
+/* 媒體牆 */
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+.media-grid>*{min-width:0}
+.mcard{display:block;background:var(--foam);border:1px solid var(--line);border-radius:18px;padding:26px 28px;color:var(--ink);transition:transform .3s ease,box-shadow .3s ease}
+.mcard:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(13,33,73,.14);text-decoration:none}
+.mcard .src{font-size:20px;font-weight:800;letter-spacing:.18em;color:var(--red);margin-bottom:10px}
+.mcard h3{font-size:24px;line-height:1.55;color:var(--navy);margin-bottom:10px}
+.mcard p{color:var(--muted);font-size:20px}
+
+/* 照片牆 */
+.wall-sec{background:var(--sand)}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.wall>*{min-width:0}
+.wall figure{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 10px 26px rgba(13,33,73,.10)}
+.wall .ph{overflow:hidden}
+.wall img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.wall figure:hover img{transform:scale(1.06)}
+.wall figcaption{color:var(--ink);font-size:20px;padding:13px 18px}
+
+/* 聯絡 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.contact-grid>*{min-width:0}
+.ccard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;box-shadow:0 12px 30px rgba(13,33,73,.08)}
+.ccard h3{font-size:27px;color:var(--navy);margin-bottom:16px}
+.ccard p{margin-bottom:10px;color:#3c4a57}
+.ccard .big{font-size:30px;font-weight:800;color:var(--navy)}
+.btn{display:inline-block;background:var(--red);color:#fff;font-weight:800;border-radius:999px;padding:13px 34px;margin-top:14px;transition:transform .25s ease}
+.btn:hover{transform:translateY(-3px);text-decoration:none;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.chips span,.chips a{background:var(--foam);border:1px solid var(--line);border-radius:999px;padding:6px 18px;font-size:20px;color:var(--navy);font-weight:700;text-decoration:none}
+
+/* 頁尾 */
+footer{background:var(--navy);color:#dce6f4;text-align:center;padding:52px 20px 60px}
+footer p{margin:8px 0;font-size:21px}
+footer a{color:var(--gold2)}
+#topBtn{position:fixed;right:22px;bottom:26px;z-index:60;width:56px;height:56px;border-radius:50%;border:none;background:var(--red);color:#fff;font-size:26px;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .3s ease}
+#topBtn.show{opacity:1;pointer-events:auto}
+
+@media(max-width:900px){
+  body{word-break:normal}
+  .hero .wrap,.split,.contact-grid,.story-grid{grid-template-columns:1fr}
+  .cards,.good-grid,.media-grid,.wall{grid-template-columns:1fr}
+  .num-grid{grid-template-columns:1fr}
+  .hero h1{font-size:54px}
+  h2{font-size:36px}
+  .timeline::before{left:14px}
+  .tl{grid-template-columns:30px 1fr}
+  .tl .yr{grid-column:2;text-align:left;padding:0 0 4px 6px}
+  .tl .dot{grid-column:1;grid-row:1/3;margin-top:8px}
+  .tl .box{grid-column:2}
+  .dots{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="dots" aria-label="段落導覽">
+  <a href="#top" aria-label="開場"></a>
+  <a href="#numbers" aria-label="重點數字"></a>
+  <a href="#resume" aria-label="學經歷"></a>
+  <a href="#expert" aria-label="專長"></a>
+  <a href="#story" aria-label="生活事蹟"></a>
+  <a href="#good" aria-label="公益足跡"></a>
+  <a href="#media" aria-label="媒體牆"></a>
+  <a href="#wall" aria-label="照片牆"></a>
+  <a href="#contact" aria-label="聯絡與連結"></a>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="beads"></canvas>
+  <div class="wrap">
+    <div>
+      <p class="kicker">台南・<span class="nw">高強珠心算數學</span></p>
+      <h1>洪嘉鴻</h1>
+      <p class="en">HUNG CHIA-HUNG</p>
+      <p class="tag"><span class="nw">珠算九段</span>、<span class="nw">心算十段</span>，<br>把計算力教成<span class="nw">孩子的自信</span></p>
+      <p class="sub">他是<span class="nw">高強珠心算數學補習班</span>創辦人兼主任，也是<span class="nw">台南市補習教育事業協會</span><span class="nw">第十三屆理事長</span>。堅持<span class="nw">小班制個別指導</span>、<span class="nw">家教式個性化教學</span>，陪孩子打好基礎、建立自信。</p>
+      <div class="badges">
+        <span class="nw">補教協會第十三屆理事長</span>
+        <span class="nw">全國補教師鐸獎</span>
+        <span class="nw">高強珠心算創辦人兼主任</span>
+      </div>
+    </div>
+    <figure>
+      <img src="images/hero.webp" alt="洪嘉鴻主任半身正式照">
+      <figcaption><span class="nw">洪嘉鴻主任</span>，<span class="nw">高強珠心算數學</span>創辦人</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="marquee" data-no-nw><span class="track">珠心算班　・　國小數學　・　國中數學　・　海外一對一線上教學　・　小班制個別指導　・　免費一堂課試聽　・　珠心算班　・　國小數學　・　國中數學　・　海外一對一線上教學　・　小班制個別指導　・　免費一堂課試聽　・　</span></div>
+
+<section class="numbers" id="numbers">
+  <div class="wrap">
+    <div class="num-grid">
+      <div class="num rise"><div class="v">十<small>段</small></div><div class="l"><span class="nw">心算認證</span></div></div>
+      <div class="num rise"><div class="v">九<small>段</small></div><div class="l"><span class="nw">珠算認證</span></div></div>
+      <div class="num rise"><div class="v">41<small>位</small></div><div class="l"><span class="nw">會員代表</span>服務<span class="nw">全市補教業</span></div></div>
+      <div class="num rise"><div class="v">1,250<small>個</small></div><div class="l"><span class="nw">育苗專案</span>助學名額</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="resume">
+  <div class="wrap">
+    <p class="kicker">學經歷</p>
+    <h2>從<span class="nw">算盤高手</span>，到<span class="nw">補教領航者</span></h2>
+    <p class="lead">大學商業系畢業的他，把一身珠心算功夫做成品牌，再把經驗帶進協會，服務<span class="nw">全台南市</span>的補教同業。</p>
+    <div class="split">
+      <figure class="rise">
+        <img src="images/handover.webp" alt="洪嘉鴻接任台南市補教協會第十三屆理事長交接儀式">
+        <figcaption><span class="nw">2025年1月</span>接任<span class="nw">第十三屆理事長</span>，<span class="nw">教育局長鄭新輝</span>監交（照片：<span class="nw">中華日報</span>）</figcaption>
+      </figure>
+      <ul class="resume">
+        <li class="rise"><div class="r"><span class="nw">珠算九段</span>・<span class="nw">心算十段</span></div><div class="d">大學商業系畢業，具<span class="nw">商業計算技術士乙級</span>證照，是少數珠算、心算雙高段的教學者。</div></li>
+        <li class="rise"><div class="r"><span class="nw">優良教師</span>・<span class="nw">全國補教師鐸獎</span></div><div class="d">曾獲<span class="nw">中華民國兒童珠算協會</span>優良教師獎，並獲頒<span class="nw">全國補教師鐸獎</span>。</div></li>
+        <li class="rise"><div class="r"><span class="nw">高強珠心算數學</span>創辦人兼主任</div><div class="d">在<span class="nw">台南市東區</span>、<span class="nw">南區</span>設有<span class="nw">兩處分班</span>，獲<span class="nw">中華民國兒童珠算協會</span>、<span class="nw">中華珠算心算教育學會</span>強力推薦為<span class="nw">最優良珠心算教育機構</span>。</div></li>
+        <li class="rise"><div class="r"><span class="nw">台南市補習教育事業協會</span><span class="nw">第十三屆理事長</span></div><div class="d"><span class="nw">2025年1月</span>接任，推動<span class="nw">會員代表制</span>，把幹部訂為「<span class="nw">行動理監事</span>」，全力協助服務會員。</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="expert" id="expert">
+  <div class="wrap">
+    <p class="kicker">專長</p>
+    <h2><span class="nw">小班制</span>，為每個孩子<span class="nw">量身打造</span></h2>
+    <p class="lead">教學理念是<span class="nw">小班制個別指導</span>與<span class="nw">家教式個性化教學</span>：透過珠心算訓練培養<span class="nw">專注力</span>、<span class="nw">反應力</span>、<span class="nw">思考能力</span>與<span class="nw">自信心</span>，規劃完整教學進度與補救教學，課後義務輔導學習疑難。</p>
+    <div class="cards">
+      <article class="card rise">
+        <img src="images/abacus.webp" alt="學生雙手撥珠練習珠心算">
+        <div class="body">
+          <h3><span class="nw">珠心算班</span></h3>
+          <p>適合<span class="nw">中班（含）以上</span>幼童。把數字轉成<span class="nw">腦中的算珠影像</span>，<span class="nw">加、減、乘、除</span>迅速運算，<span class="nw">紮實訓練腦力。</span></p>
+          <ul>
+            <li><span class="nw">小班制教學</span>、<span class="nw">雙手撥珠</span></li>
+            <li><span class="nw">記憶力增強</span>、<span class="nw">注意力集中</span></li>
+            <li><span class="nw">思考反應敏捷</span>、提高<span class="nw">計算能力</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="card rise">
+        <img src="images/classroom.webp" alt="小班制數學教室上課情形">
+        <div class="body">
+          <h3><span class="nw">國小數學</span>・<span class="nw">國中數學</span></h3>
+          <p><span class="nw">國小數學</span>從<span class="nw">大班到六年級</span>，建立堅實的數學基礎；<span class="nw">國中數學</span>依學生程度調整進度，協助打好課內基礎與升學準備。</p>
+          <ul>
+            <li>依程度調整<span class="nw">教學內容</span></li>
+            <li>完整進度規劃＋<span class="nw">補救教學</span></li>
+            <li>課後<span class="nw">義務輔導</span>學習疑難</li>
+          </ul>
+        </div>
+      </article>
+      <article class="card rise">
+        <img src="images/online.webp" alt="海外一對一線上珠心算教學">
+        <div class="body">
+          <h3><span class="nw">海外一對一線上教學</span></h3>
+          <p>人在國外，也能跟著台灣老師持續學習珠心算。已有居住海外的學生，透過<span class="nw">線上一對一</span>方式持續學習<span class="nw">超過兩年</span>。</p>
+          <ul>
+            <li><span class="nw">一對一</span>即時互動教學</li>
+            <li>服務<span class="nw">海外</span>及<span class="nw">外縣市</span>學生</li>
+            <li>免費<span class="nw">一堂課試聽</span>預約</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <p class="kicker">生活事蹟</p>
+    <h2>二十多年，<span class="nw">一步一腳印</span></h2>
+    <p class="lead">從<span class="nw">品牌商標</span>、<span class="nw">教學獲獎</span>到接掌協會，他的每一步都圍繞著同一件事：讓孩子學得好、讓同業走得穩。</p>
+    <div class="story-grid">
+      <div class="timeline">
+        <div class="tl rise"><div class="yr">2000</div><div class="dot"></div><div class="box"><h3><span class="nw">高強品牌</span>起步</h3><p>申請「<span class="nw">高強補習班</span>」商標，<span class="nw">2001年</span>完成註冊，在<span class="nw">台南市南區</span>扎根珠心算教學。</p></div></div>
+        <div class="tl rise"><div class="yr">2011</div><div class="dot"></div><div class="box"><h3>「<span class="nw">高強及圖</span>」商標註冊</h3><p>品牌識別完成註冊，圖樣文字「<span class="nw">高強專業珠心算</span>」，定位專業珠算、心算補習教育。</p></div></div>
+        <div class="tl rise"><div class="yr">2021</div><div class="dot"></div><div class="box"><h3>獲頒<span class="nw">全國補教師鐸獎</span></h3><p>在<span class="nw">台南市補習教育暨品保協會</span>表揚活動中，獲頒<span class="nw">全國補教師鐸獎</span>，肯定教學認真。</p></div></div>
+        <div class="tl rise"><div class="yr">2025</div><div class="dot"></div><div class="box"><h3>接任<span class="nw">第十三屆理事長</span></h3><p><span class="nw">1月12日</span>在<span class="nw">福爾摩沙遊艇酒店</span>舉行<span class="nw">會員大會</span>，席開<span class="nw">110桌</span>、<span class="nw">超過千人</span>參與；首度改採<span class="nw">會員代表制</span>，<span class="nw">三選區</span>選出<span class="nw">41位</span>會員代表。</p></div></div>
+        <div class="tl rise"><div class="yr">2025</div><div class="dot"></div><div class="box"><h3><span class="nw">育苗專案</span>助學<span class="nw">1,250名</span>學子</h3><p>號召<span class="nw">90家</span>補習班參與，提供<span class="nw">1,250個</span>助學名額，<span class="nw">594名</span>全免學費、<span class="nw">683名</span>半價優惠，總價值<span class="nw">超過3,000萬元</span>。</p></div></div>
+        <div class="tl rise"><div class="yr">2025</div><div class="dot"></div><div class="box"><h3>推動<span class="nw">愛心園遊會</span></h3><p>聯合<span class="nw">扶輪社</span>與<span class="nw">台灣樂學文教慈善學會</span>，為<span class="nw">偏鄉學童</span>籌募<span class="nw">營養餐</span>與<span class="nw">圓夢旅費</span>。</p></div></div>
+      </div>
+      <div class="story-side">
+        <figure class="rise">
+          <img src="images/mayorcup.webp" alt="洪嘉鴻主任與市長盃得獎學生合影">
+          <figcaption><span class="nw">洪嘉鴻主任</span>（中）與<span class="nw">市長盃</span>得獎學生合影（照片：<span class="nw">高強珠心算官網</span>）</figcaption>
+        </figure>
+        <div class="quote rise">
+          <p>「我在高強學習數學已經<span class="nw">超過十一年</span>。從最初的<span class="nw">珠算啟蒙</span>，到後來學習心算，再一路進入數學課程，就像是在心中種下一顆屬於數學的種子。」</p>
+          <p class="who">學生見證：馬言芝（<span class="nw">國立臺南女子高級中學</span><span class="nw">雙語資優班</span>）</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="good" id="good">
+  <div class="wrap">
+    <p class="kicker">公益足跡</p>
+    <h2>教育<span class="nw">向下扎根</span>，心繫<span class="nw">偏鄉孩子</span></h2>
+    <p class="lead">他說：「我們在城市提供<span class="nw">優質補教服務</span>，但心卻繫於偏鄉。」接任理事長後，把公益做成協會的日常。</p>
+    <div class="good-grid">
+      <div class="gcard rise"><div class="ic">🌱</div><h3><span class="nw">育苗專案</span></h3><p>號召<span class="nw">90家</span>補習班共襄善舉，提供<span class="nw">1,250個</span>助學名額給<span class="nw">弱勢家庭</span>與<span class="nw">突發事故</span>學生，助學金額<span class="nw">超過3,000萬元</span>。</p></div>
+      <div class="gcard rise"><div class="ic">🎪</div><h3>「<span class="nw">快樂成長，學習到老</span>」<span class="nw">愛心園遊會</span></h3><p>聯合<span class="nw">台南西區扶輪社</span>、<span class="nw">台江扶輪社</span>與<span class="nw">台灣樂學文教慈善學會</span>，義賣所得全數用於慈善，為<span class="nw">偏鄉學童</span>籌<span class="nw">營養餐</span>與<span class="nw">圓夢旅費。</span></p></div>
+      <div class="gcard rise"><div class="ic">🤝</div><h3>「<span class="nw">行動理監事</span>」團隊</h3><p>首度推動<span class="nw">會員代表制</span>，<span class="nw">41位</span>代表每人服務<span class="nw">8名</span>會員，讓<span class="nw">323家</span>會員補習班找得到人、問得到事。</p></div>
+      <div class="gcard rise"><div class="ic">📚</div><h3>課後<span class="nw">義務輔導</span></h3><p>在自家補習班堅持<span class="nw">小班制個別指導</span>，規劃完整進度與<span class="nw">補救教學</span>，義務輔導學生的學習疑難。</p></div>
+      <div class="gcard rise"><div class="ic">🏆</div><h3>表揚<span class="nw">優良補教教師</span></h3><p>主辦<span class="nw">補教優良教師頒獎典禮</span>，經初審、複審、決審選出<span class="nw">20位</span>獲獎教師，肯定杏壇付出。</p></div>
+      <div class="gcard rise"><div class="ic">🧭</div><h3>協助同業<span class="nw">經營規劃</span></h3><p>協會持續協助業者在<span class="nw">經營規劃</span>、<span class="nw">班務課程</span>安排上加強「思考、溝通、調整」，推動<span class="nw">補習教育</span>專業發展。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="media">
+  <div class="wrap">
+    <p class="kicker">媒體牆</p>
+    <h2>媒體眼中的<span class="nw">洪嘉鴻理事長</span></h2>
+    <p class="lead">從接任交接到<span class="nw">育苗助學</span>，他的身影常出現在台南補教新聞裡。</p>
+    <div class="media-grid">
+      <a class="mcard rise" href="https://www.cdns.com.tw/articles/1152191" target="_blank" rel="noopener"><div class="src">中華日報</div><h3><span class="nw">台南市補教協會</span>理監事交接，<span class="nw">洪嘉鴻</span>接任<span class="nw">第十三屆理事長</span></h3><p>席開<span class="nw">110桌</span>、<span class="nw">超過千人</span>參與，他強調以「<span class="nw">行動理監事</span>」團隊協助會員。</p></a>
+      <a class="mcard rise" href="https://news.ltn.com.tw/news/life/breakingnews/4923660" target="_blank" rel="noopener"><div class="src">自由時報</div><h3><span class="nw">台南另類選舉</span>：<span class="nw">補教協會</span>今年改<span class="nw">會員代表制</span>競選</h3><p>全市分<span class="nw">3選區</span>選出<span class="nw">41位</span>會員代表，每位代表服務<span class="nw">8名</span>會員。</p></a>
+      <a class="mcard rise" href="https://udn.com/news/story/6885/9035309" target="_blank" rel="noopener"><div class="src">聯合新聞網</div><h3><span class="nw">南市補習教育</span>育苗有成，<span class="nw">1,250人</span>受惠助學<span class="nw">3,000萬</span></h3><p><span class="nw">90家</span>補習班共襄善舉，<span class="nw">594名</span>全免、<span class="nw">683名</span>半價，市長<span class="nw">黃偉哲</span>到場祝賀。</p></a>
+      <a class="mcard rise" href="https://www.ettoday.net/news/20250928/3041718.htm" target="_blank" rel="noopener"><div class="src">ETtoday 新聞雲</div><h3><span class="nw">台南補教優良教師</span>頒獎，<span class="nw">育苗專案</span>助學<span class="nw">弱勢學子</span></h3><p>經初審、複審、決審選出<span class="nw">20位</span>優良教師，業者投入公益展現<span class="nw">教育回饋社會</span>的決心。</p></a>
+      <a class="mcard rise" href="https://www.peopo.org/news/826882" target="_blank" rel="noopener"><div class="src">PeoPo 公民新聞</div><h3><span class="nw">補教</span>、<span class="nw">扶輪社</span>、<span class="nw">慈善會</span>跨界公益：為<span class="nw">偏鄉學童</span>籌<span class="nw">營養餐</span>與<span class="nw">圓夢旅費</span></h3><p>「<span class="nw">快樂成長，學習到老</span>」<span class="nw">愛心園遊會</span>，義賣所得全數用於慈善。</p></a>
+      <a class="mcard rise" href="https://www.cdns.com.tw/articles/518907" target="_blank" rel="noopener"><div class="src">中華日報</div><h3><span class="nw">教學認真</span>，<span class="nw">26位</span>補教師獲表揚</h3><p><span class="nw">高強珠心算洪嘉鴻</span>獲頒<span class="nw">全國補教師鐸獎</span>，肯定杏壇認真付出。</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="wall-sec" id="wall">
+  <div class="wrap">
+    <p class="kicker">照片牆</p>
+    <h2>獎盃與笑容，<span class="nw">孩子的高光時刻</span></h2>
+    <p class="lead">從<span class="nw">市長盃</span>賽場到<span class="nw">檢定考場</span>，高強的孩子一次次抱回獎盃與獎狀。</p>
+    <div class="wall">
+      <figure class="rise"><div class="ph"><img src="images/wall-mayor2024.webp" alt="市長盃比賽師生團體合影"></div><figcaption><span class="nw">市長盃比賽</span>，師生抱著獎盃合影</figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-mayor2025.webp" alt="學生抱著市長盃獎盃"></div><figcaption>小選手抱回<span class="nw">市長盃獎盃</span>與獎狀</figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-group1.webp" alt="市長盃得獎學生團體照"></div><figcaption><span class="nw">市長盃</span>得獎學生<span class="nw">團體合影</span></figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-group2.webp" alt="檢定競賽得獎合影"></div><figcaption><span class="nw">檢定競賽</span>，獎狀獎盃<span class="nw">滿載而歸</span></figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-honor1.webp" alt="學霸榮耀錄取第一志願海報"></div><figcaption>「<span class="nw">學霸榮耀</span>」錄取<span class="nw">第一志願</span>（官網海報）</figcaption></figure>
+      <figure class="rise"><div class="ph"><img src="images/wall-honor2.webp" alt="學霸榮耀錄取第一志願海報"></div><figcaption>努力成就夢想，<span class="nw">未來無可限量</span>（官網海報）</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker">聯絡與連結</p>
+    <h2>免費<span class="nw">一堂課試聽</span>，先來<span class="nw">認識高強</span></h2>
+    <p class="lead">歡迎預約試上課程，讓老師了解孩子的學習狀況與課程適應情形。<span class="nw">上課時間</span>：週一至週五 <span class="nw">16:30–21:00</span>、週六 <span class="nw">10:00–16:00</span>。</p>
+    <div class="contact-grid">
+      <div class="ccard rise">
+        <h3><span class="nw">東區分班</span></h3>
+        <p>地址：<span class="nw">台南市東區</span><span class="nw">中華東路二段295巷30號</span></p>
+        <p>電話：<a class="big nw" href="tel:+88663353015">06-335-3015</a></p>
+        <div class="chips"><a class="nw" href="https://facebook.com/108425310771485" target="_blank" rel="noopener">FB 粉絲專頁（東區）</a></div>
+        <a class="btn" href="https://www.gogi.com.tw/" target="_blank" rel="noopener">高強珠心算數學 官網</a>
+      </div>
+      <div class="ccard rise">
+        <h3><span class="nw">南區分班</span></h3>
+        <p>地址：<span class="nw">台南市南區長南街34號</span></p>
+        <p>電話：<a class="big nw" href="tel:+88662641895">06-264-1895</a></p>
+        <div class="chips"><a class="nw" href="https://facebook.com/346236658818587" target="_blank" rel="noopener">FB 粉絲專頁（南區）</a></div>
+        <a class="btn" href="https://www.gogi.com.tw/contact" target="_blank" rel="noopener">線上留言諮詢</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>本網頁由 Muse AI 製作</p>
+  <p>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></p>
+  <p>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></p>
+  <p><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></p>
+</footer>
+
+<button id="topBtn" aria-label="回到頂部">↑</button>
+
+<script>
+// 算珠 Canvas：金色算珠緩緩下落
+(function(){
+  var c=document.getElementById('beads'),x=c.getContext('2d'),W,H,bs=[];
+  function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;}
+  rs();addEventListener('resize',rs);
+  for(var i=0;i<42;i++)bs.push({x:Math.random(),y:Math.random(),r:3+Math.random()*8,s:.0007+Math.random()*.0016,o:.15+Math.random()*.4});
+  (function loop(){
+    x.clearRect(0,0,W,H);
+    bs.forEach(function(b){
+      b.y+=b.s;if(b.y>1.03){b.y=-.03;b.x=Math.random();}
+      var px=b.x*W+Math.sin(b.y*18)*10,py=b.y*H;
+      x.beginPath();x.ellipse(px,py,b.r*1.25,b.r*.82,0,0,7);
+      x.fillStyle='rgba(243,212,137,'+b.o+')';x.fill();
+      x.beginPath();x.ellipse(px-b.r*.35,py-b.r*.3,b.r*.32,b.r*.2,-.5,0,7);
+      x.fillStyle='rgba(255,255,255,'+(b.o*.9)+')';x.fill();
+    });
+    requestAnimationFrame(loop);
+  })();
+})();
+// 捲動淡入＋錨點直達修正
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.12});
+document.querySelectorAll('.rise').forEach(function(el){io.observe(el);});
+function revealInView(){
+  document.querySelectorAll('.rise:not(.in)').forEach(function(el){
+    var r=el.getBoundingClientRect();
+    if(r.top<innerHeight&&r.bottom>0)el.classList.add('in');
+  });
+}
+revealInView();
+addEventListener('load',function(){setTimeout(revealInView,400);});
+addEventListener('hashchange',function(){setTimeout(revealInView,650);setTimeout(revealInView,1300);});
+// 導覽圓點＋回頂按鈕
+var dots=document.querySelectorAll('.dots a'),secs=[...dots].map(function(a){return document.querySelector(a.getAttribute('href'));});
+var topBtn=document.getElementById('topBtn');
+addEventListener('scroll',function(){
+  var y=scrollY+innerHeight*.4,cur=0;
+  secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i;});
+  dots.forEach(function(a,i){a.classList.toggle('on',i===cur);});
+  topBtn.classList.toggle('show',scrollY>700);
+},{passive:true});
+topBtn.onclick=function(){scrollTo({top:0,behavior:'smooth'});};
+</script>
+</body>
+</html>
